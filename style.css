@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f0f0f;
+  color: white;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #1a1a1a;
+}
+
+a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.sidebar {
+  width: 200px;
+  height: 100vh;
+  background: #1a1a1a;
+  position: fixed;
+  padding: 20px;
+}
+
+.main {
+  margin-left: 220px;
+  padding: 20px;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #5865F2;
+  color: white;
+  border-radius: 8px;
+}
+
+.center {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.small {
+  font-size: 12px;
+  opacity: 0.6;
+}
